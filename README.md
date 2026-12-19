@@ -3,7 +3,7 @@
 <!-- Header Banner matching your Charcoal, Cyan, Emerald & Amber Gold palette -->
 <img src="https://vercel.app" width="100%" />
 
-[![Typing SVG](https://demolab.com)](https://git.io)
+[![Typing SVG](https://demolab.com)](https://github.com/DenverCoder1/readme-typing-svg)
 
 </div>
 
@@ -24,20 +24,20 @@ Welcome to **`pavan-ai-architect-lab`** — an open-source engineering space foc
 ![Python](https://shields.io)
 ![PyTorch](https://shields.io)
 ![Ollama](https://shields.io)
-![LangChain](https://shields.io)
-![RAG](https://shields.io)
+![Agentic Workflows](https://shields.io)
+![RAG & Vector DBs](https://shields.io)
 
 #### Systems, Data & Infrastructure
 ![Docker](https://shields.io)
 ![Kubernetes](https://shields.io)
 ![Apache Kafka](https://shields.io)
 ![MongoDB](https://shields.io)
-![Linux](https://shields.io)
+![Linux & Edge](https://shields.io)
 
 #### Future AI & Robotics R&D
-![ROS2](https://shields.io)
-![Computer Vision](https://shields.io)
-![Edge AI](https://shields.io)
+![ROS2 & Simulation](https://shields.io)
+![Vision-Language-Action](https://shields.io)
+![Edge Control Loops](https://shields.io)
 
 ---
 
